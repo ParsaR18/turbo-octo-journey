@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "role": "مسئول ثبت سفارش",
+    "permissions": ["create_order"]
+  },
+  {
+    "id": 2,
+    "role": "مسئول برنامه‌ریزی",
+    "permissions": ["define_formula"]
+  },
+  {
+    "id": 3,
+    "role": "مدیر عامل",
+    "permissions": ["all"]
+  },
+  {
+    "id": 4,
+    "role": "اپراتور دستگاه",
+    "permissions": ["operate_machine"]
+  }
+]

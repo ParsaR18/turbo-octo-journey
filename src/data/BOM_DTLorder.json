@@ -1,0 +1,17 @@
+[
+  {
+    "ID": 1,
+    "BOM_ID": "BOM-001",
+    "DTLorderID": 1
+  },
+  {
+    "ID": 2,
+    "BOM_ID": "BOM-001",
+    "DTLorderID": 2
+  },
+  {
+    "ID": 3,
+    "BOM_ID": "BOM-002",
+    "DTLorderID": 3
+  }
+]
