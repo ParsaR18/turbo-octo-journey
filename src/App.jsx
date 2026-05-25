@@ -11,7 +11,8 @@ import OrderFormulaRegistration from "./pages/OrderFormulaRegistration";
 import PriceUpdatePage from "./pages/PriceUpdatePage";
 import OrderViewPage from "./pages/OrderViewPage";
 import CommercialCosts from "./pages/CommercialCosts";
-import FormulaDefinition from './pages/FormulaDefinition';
+import CommercialCostRegistration from "./pages/CommercialCostRegistration";
+import FormulaDefinition from "./pages/FormulaDefinition";
 import { AuthProvider, useAuth } from "./contexts/AuthContext";
 import "./App.css";
 
@@ -54,8 +55,9 @@ function AppContent() {
                 <Nav.Link as={Link} to="/commercial-costs">
                   هزینه‌های سفارش
                 </Nav.Link>
-                <Nav.Link as={Link} to="/define-formula">تعریف فرمول</Nav.Link>
-
+                <Nav.Link as={Link} to="/define-formula">
+                  تعریف فرمول
+                </Nav.Link>
               </Nav>
             </Navbar.Collapse>
           </Container>
@@ -74,15 +76,17 @@ function AppContent() {
                 path="/order-formula/:dtlOrderId"
                 element={<OrderFormulaRegistration />}
               />
+              <Route
+                path="/commercial-cost/:dtlOrderId"
+                element={<CommercialCostRegistration />}
+              />
               <Route path="/update-prices" element={<PriceUpdatePage />} />
               <Route path="/view-orders" element={<OrderViewPage />} />
               <Route path="/commercial-costs" element={<CommercialCosts />} />
               <Route path="/define-formula" element={<FormulaDefinition />} />
-
             </Routes>
           </Container>
         </main>
-
       </div>
     </Router>
   );
